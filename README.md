@@ -1,7 +1,7 @@
 # CampusIQ — Private On-Device AI Assistant for Universities
 ---
 
-- **Pitch Video link :** https://www.loom.com/share/1e574a80d5f5457f943f7f39130c697e
+- **Pitch Video link :** https://www.loom.com/share/cd3b2cb7d8bb40fd976c88427ba6628a
 
 ## Features
 
