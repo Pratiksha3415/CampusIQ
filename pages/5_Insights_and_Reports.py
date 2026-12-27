@@ -86,23 +86,16 @@ with c2:
 
 st.divider()
 st.markdown("### 3. Submission Documents Preview")
-doc_tabs = st.tabs(["3-Min Demo & Pitch Script", "Tools & Time-Spent Report", "Setup Guide"])
+doc_tabs = st.tabs(["Tools & Time-Spent Report", "Setup Guide"])
 
 with doc_tabs[0]:
-    p = docs_dir / "pitch_and_demo_script.md"
-    if p.exists():
-        st.markdown(p.read_text(encoding="utf-8"))
-    else:
-        st.info("`docs/pitch_and_demo_script.md` will appear here once generated.")
-
-with doc_tabs[1]:
     p = docs_dir / "tools_and_time_report.md"
     if p.exists():
         st.markdown(p.read_text(encoding="utf-8"))
     else:
         st.info("`docs/tools_and_time_report.md` will appear here once generated.")
 
-with doc_tabs[2]:
+with doc_tabs[1]:
     p = Path(__file__).resolve().parent.parent / "README.md"
     if p.exists():
         st.markdown(p.read_text(encoding="utf-8"))
