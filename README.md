@@ -1,9 +1,7 @@
 # CampusIQ — Private On-Device AI Assistant for Universities
-
-> Independent prototype built for the **Reducate.ai AI & Data Science Internship Assignment**.  
-> Demonstrates concepts relevant to **Coding Pro** (AI-enabled campuses & education) and **Planto.ai** (on-device, privacy-first AI). *Not officially affiliated with or integrated into either company.*
-
 ---
+
+- **Pitch Video link :** https://www.loom.com/share/1e574a80d5f5457f943f7f39130c697e
 
 ## Features
 
@@ -44,7 +42,6 @@ CampusIQ/
 ├── evaluation/
 │   └── question_suite.json             # 25-question suite (10 easy, 10 hard, 5 unans.)
 ├── docs/
-│   ├── pitch_and_demo_script.md        # 3-min demo script & VC/CTO pitch
 │   └── tools_and_time_report.md        # One-page tools & time-spent report
 ├── outputs/                            # Generated CSV/Excel reports
 ├── requirements.txt
@@ -84,30 +81,18 @@ streamlit run app.py
 Open the local URL printed by Streamlit (usually `http://localhost:8501`).
 
 ---
+### Screenshots
 
-## How to Demo & Test
+<img width="1917" height="1067" alt="image" src="https://github.com/user-attachments/assets/b4f382c8-4ef9-4a56-b49d-4b1c87673929" />
+<img width="1892" height="1060" alt="image" src="https://github.com/user-attachments/assets/345e5ac5-7d19-4633-8522-70b6e2e0f23e" />
+<img width="1917" height="1045" alt="image" src="https://github.com/user-attachments/assets/8562caf7-fad3-493a-8a6e-c33e5219e49d" />
+<img width="1917" height="997" alt="image" src="https://github.com/user-attachments/assets/73e3d232-9887-4a3a-b43f-277b183e8443" />
+<img width="1917" height="1067" alt="image" src="https://github.com/user-attachments/assets/e598550b-b8af-408c-8478-9bad5c5f768d" />
 
-1. **Overview Dashboard:** Confirm Ollama shows **Online**, model shows **Available**, and host RAM is displayed from `psutil`.
-2. **AI Document Assistant:**
-   - Upload any public academic PDF of **40+ pages** (e.g., university handbook, syllabus catalog, NEP 2020 PDF).
-   - Ask 2–3 questions directly answerable from the PDF and verify the **Source Passages** expander cites exact page numbers.
-   - Ask an off-topic question (e.g., *"What is the cafeteria's daily samosa count?"*) and confirm it returns `"I could not find this information in the uploaded document."`
-3. **Document Library:** Inspect extracted text page by page, verify 40+ page indicator, or delete/switch active PDFs.
-4. **Evaluation Lab:**
-   - Update `evaluation/question_suite.json` if you want exact expected answers/pages tailored to your specific PDF.
-   - Click **Run Baseline (Before)** with chunk size `600`, then **Run Experiment (After)** with chunk size `1200`.
-   - Review the real comparison table, latency/accuracy charts, three worst failures, and export to `.xlsx`.
-5. **University Intelligence:** Filter by state, search by name/city, inspect evidence & `Data_Availability_Notes`, view stacked breakdown chart, and download the Excel workbook.
-6. **Insights & Reports:** Download CSV/Excel exports and preview the pitch script and tools report.
 
-### Suggested Screenshots for Submission
-1. Overview Dashboard showing live Ollama status and privacy architecture.
-2. AI Document Assistant answering a question with expanded Source Passages (`Page X`).
-3. AI Document Assistant refusing an unanswerable question cleanly.
-4. Evaluation Lab showing real measured metrics + Before/After comparison chart.
-5. University Intelligence ranked table + stacked top-10 breakdown chart.
 
----
+
+
 
 ## Limitations & Honesty Notes
 - **Scanned PDFs:** Image-only/scanned PDFs cannot be extracted without OCR; CampusIQ detects and warns gracefully instead of crashing.
